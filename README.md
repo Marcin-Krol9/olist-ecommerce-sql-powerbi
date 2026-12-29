@@ -38,7 +38,7 @@ Wartości w BRL. „Przychód" oznacza sumę cen pozycji (bez kosztów dostawy),
 ![Sprzedawcy](images/03_sprzedawcy.png)
 
 - Wszystkich 10 sprzedawców z największą liczbą zamówień jest z São Paulo (każdy ma ponad 1000 zamówień). W rankingu przychodu 9 z 10 jest z SP, a drugie miejsce zajmuje sprzedawca z BA (223 tys. BRL przy zaledwie 358 zamówieniach, bo średnia wartość jego zamówienia to 622,28 BRL wobec 137,43 BRL w całym zbiorze).
-- Najszybciej przekazują paczkę kurierowi sprzedawcy z SP i MG (sprzedawcy z min. 100 zamówieniami, najlepszy średnio ok. 0,9 dnia). W top 10 najszybszego transportu (min. 200 zamówień) jest 7 sprzedawców z SP, 2 z RS i 1 z MG.
+- Najszybciej przekazują paczkę kurierowi sprzedawcy z SP i MG (sprzedawcy z min. 100 zamówieniami, najlepszy średnio ok. 0,9 dnia). W top 10 najszybszego transportu (również min. 100 zamówień) jest 7 sprzedawców z SP, 2 z RS i 1 z MG.
 - SP dominuje, bo to największy rynek sprzedawców (ok. 60% sprzedawców) i kupujących, więc przesyłki mają krótką trasę. Przychód nie jest jednak skupiony u kilku gigantów: 10 największych sprzedawców daje 13,2% całości.
 
 ### 4. Kategorie: co kupują klienci w poszczególnych stanach?
@@ -60,7 +60,7 @@ Wartości w BRL. „Przychód" oznacza sumę cen pozycji (bez kosztów dostawy),
 
 - Liczba pozycji zamówień: 112 650; udziały procentowe w analizach Pareto sumują się do 100%.
 - Zamówienia anulowane są wykluczone ze sprzedaży. Czas dostawy liczony jest tylko dla zamówień ze statusem `delivered` (96,48 tys.), dlatego ta liczba różni się od liczby zamówień na stronie o kategoriach (98,21 tys.).
-- ID sprzedawców w zbiorze to 32-znakowe skróty, bez nazw. Rankingi sprzedawców mają progi 100 i 200 zamówień, żeby ograniczyć wpływ małych prób.
+- ID sprzedawców w zbiorze to 32-znakowe skróty, bez nazw. Rankingi szybkości sprzedawców mają próg 100 zamówień, żeby ograniczyć wpływ małych prób.
 - Wyniki dla małych stanów (np. RR) opierają się na niewielu zamówieniach i są mniej wiarygodne.
 - Czyszczenie nazw miast w tabeli geolokalizacji (usuwanie znaków diakrytycznych) zostało wykonane, ale ostateczna analiza korzysta z nazw miast z tabel klientów i sprzedawców, które nie wymagały poprawek.
 
